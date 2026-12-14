@@ -1,0 +1,24 @@
+{
+  "name": "resonance-prototype",
+  "version": "2.2.0",
+  "description": "Resonance — Tinder-style art matching prototype. Client-side compression (AVIF/WebP/JPEG via jsquash WASM, MP3 via lamejs) so the app works on low/inconsistent networks: only the small compressed rendition crosses the wire, the big original never leaves the device. v2.2 adds an Artist Similarity graph page (D3 force-directed, genre-based) and a larger seeded roster of 17 artists with genre tags.",
+  "type": "commonjs",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js",
+    "init-db": "node src/db.js",
+    "seed": "node src/seed.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.1",
+    "better-sqlite3": "^11.8.1"
+  },
+  "allowScripts": {
+    "better-sqlite3@11.10.0": true
+  }
+}
